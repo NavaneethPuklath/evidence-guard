@@ -1,0 +1,53 @@
+{
+ "IAM-01": [
+  "user008@example.com",
+  "user013@example.com",
+  "user047@example.com",
+  "user065@example.com",
+  "user075@example.com"
+ ],
+ "IAM-02": [
+  "user010@example.com",
+  "user069@example.com",
+  "user106@example.com"
+ ],
+ "IAM-03": [
+  "user005@example.com",
+  "user012@example.com",
+  "user028@example.com",
+  "user056@example.com"
+ ],
+ "GWS-01": [
+  "user009@example.com",
+  "user031@example.com",
+  "user054@example.com"
+ ],
+ "GWS-02": [
+  "user055@example.com"
+ ],
+ "GWS-03": [
+  "user016@example.com",
+  "user029@example.com",
+  "user073@example.com"
+ ],
+ "GCP-01": [
+  "allUsers",
+  "legacy-deploy@demo-project.iam.gserviceaccount.com",
+  "user001@example.com"
+ ],
+ "GCP-02": [
+  "backup@demo-project.iam.gserviceaccount.com",
+  "legacy-deploy@demo-project.iam.gserviceaccount.com"
+ ],
+ "END-01": [
+  "mac-081",
+  "mac-093",
+  "mac-097",
+  "mac-110"
+ ],
+ "END-02": [
+  "mac-074",
+  "mac-091",
+  "mac-118"
+ ]
+}

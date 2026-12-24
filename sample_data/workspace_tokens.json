@@ -1,0 +1,276 @@
+[
+ {
+  "userKey": "user056@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user004@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user024@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user001@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user068@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user095@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user063@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user057@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user043@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user101@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user022@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user059@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user049@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user054@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user045@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user018@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user116@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user047@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user046@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user104@example.com",
+  "clientId": "approved-calendar.apps.example",
+  "displayText": "Calendar Helper",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive"
+  ]
+ },
+ {
+  "userKey": "user016@example.com",
+  "clientId": "ai-notes.apps.example",
+  "displayText": "AI Meeting Notes",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive",
+   "https://www.googleapis.com/auth/gmail.readonly"
+  ]
+ },
+ {
+  "userKey": "user029@example.com",
+  "clientId": "ai-notes.apps.example",
+  "displayText": "AI Meeting Notes",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive",
+   "https://www.googleapis.com/auth/gmail.readonly"
+  ]
+ },
+ {
+  "userKey": "user073@example.com",
+  "clientId": "ai-notes.apps.example",
+  "displayText": "AI Meeting Notes",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email",
+   "https://www.googleapis.com/auth/drive",
+   "https://www.googleapis.com/auth/gmail.readonly"
+  ]
+ },
+ {
+  "userKey": "user048@example.com",
+  "clientId": "poll-maker.apps.example",
+  "displayText": "Poll Maker",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email"
+  ]
+ },
+ {
+  "userKey": "user116@example.com",
+  "clientId": "poll-maker.apps.example",
+  "displayText": "Poll Maker",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email"
+  ]
+ },
+ {
+  "userKey": "user056@example.com",
+  "clientId": "poll-maker.apps.example",
+  "displayText": "Poll Maker",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email"
+  ]
+ },
+ {
+  "userKey": "user018@example.com",
+  "clientId": "poll-maker.apps.example",
+  "displayText": "Poll Maker",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email"
+  ]
+ },
+ {
+  "userKey": "user029@example.com",
+  "clientId": "poll-maker.apps.example",
+  "displayText": "Poll Maker",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email"
+  ]
+ },
+ {
+  "userKey": "user099@example.com",
+  "clientId": "poll-maker.apps.example",
+  "displayText": "Poll Maker",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email"
+  ]
+ },
+ {
+  "userKey": "user002@example.com",
+  "clientId": "poll-maker.apps.example",
+  "displayText": "Poll Maker",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email"
+  ]
+ },
+ {
+  "userKey": "user102@example.com",
+  "clientId": "poll-maker.apps.example",
+  "displayText": "Poll Maker",
+  "scopes": [
+   "https://www.googleapis.com/auth/userinfo.email"
+  ]
+ }
+]

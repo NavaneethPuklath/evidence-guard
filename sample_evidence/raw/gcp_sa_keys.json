@@ -1,0 +1,27 @@
+[
+ {
+  "name": "projects/demo-project/serviceAccounts/legacy-deploy@demo-project.iam.gserviceaccount.com/keys/key-legacy-deploy",
+  "keyType": "USER_MANAGED",
+  "validAfterTime": "2025-11-18T23:59:59.000Z"
+ },
+ {
+  "name": "projects/demo-project/serviceAccounts/backup@demo-project.iam.gserviceaccount.com/keys/key-backup",
+  "keyType": "USER_MANAGED",
+  "validAfterTime": "2026-08-25T23:59:59.000Z"
+ },
+ {
+  "name": "projects/demo-project/serviceAccounts/scheduler@demo-project.iam.gserviceaccount.com/keys/key-scheduler",
+  "keyType": "USER_MANAGED",
+  "validAfterTime": "2026-11-23T23:59:59.000Z"
+ },
+ {
+  "name": "projects/demo-project/serviceAccounts/metrics@demo-project.iam.gserviceaccount.com/keys/key-metrics",
+  "keyType": "USER_MANAGED",
+  "validAfterTime": "2026-12-11T23:59:59.000Z"
+ },
+ {
+  "name": "projects/demo-project/serviceAccounts/scheduler@demo-project.iam.gserviceaccount.com/keys/google-1",
+  "keyType": "SYSTEM_MANAGED",
+  "validAfterTime": "2025-08-10T23:59:59.000Z"
+ }
+]

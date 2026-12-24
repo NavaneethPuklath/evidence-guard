@@ -1,0 +1,1122 @@
+[
+ {
+  "hostname": "mac-001",
+  "owner": "user001@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T21:59:59.000Z"
+ },
+ {
+  "hostname": "mac-002",
+  "owner": "user002@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T10:59:59.000Z"
+ },
+ {
+  "hostname": "mac-003",
+  "owner": "user003@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T08:59:59.000Z"
+ },
+ {
+  "hostname": "mac-004",
+  "owner": "user004@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T09:59:59.000Z"
+ },
+ {
+  "hostname": "mac-005",
+  "owner": "user005@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T11:59:59.000Z"
+ },
+ {
+  "hostname": "mac-006",
+  "owner": "user006@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T20:59:59.000Z"
+ },
+ {
+  "hostname": "mac-008",
+  "owner": "user008@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T14:59:59.000Z"
+ },
+ {
+  "hostname": "mac-009",
+  "owner": "user009@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T05:59:59.000Z"
+ },
+ {
+  "hostname": "mac-011",
+  "owner": "user011@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T08:59:59.000Z"
+ },
+ {
+  "hostname": "mac-012",
+  "owner": "user012@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T10:59:59.000Z"
+ },
+ {
+  "hostname": "mac-013",
+  "owner": "user013@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T07:59:59.000Z"
+ },
+ {
+  "hostname": "mac-014",
+  "owner": "user014@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T20:59:59.000Z"
+ },
+ {
+  "hostname": "mac-015",
+  "owner": "user015@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T12:59:59.000Z"
+ },
+ {
+  "hostname": "mac-016",
+  "owner": "user016@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T04:59:59.000Z"
+ },
+ {
+  "hostname": "mac-017",
+  "owner": "user017@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T03:59:59.000Z"
+ },
+ {
+  "hostname": "mac-018",
+  "owner": "user018@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T18:59:59.000Z"
+ },
+ {
+  "hostname": "mac-019",
+  "owner": "user019@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T07:59:59.000Z"
+ },
+ {
+  "hostname": "mac-021",
+  "owner": "user021@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T18:59:59.000Z"
+ },
+ {
+  "hostname": "mac-022",
+  "owner": "user022@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T17:59:59.000Z"
+ },
+ {
+  "hostname": "mac-023",
+  "owner": "user023@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T18:59:59.000Z"
+ },
+ {
+  "hostname": "mac-024",
+  "owner": "user024@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T20:59:59.000Z"
+ },
+ {
+  "hostname": "mac-025",
+  "owner": "user025@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T17:59:59.000Z"
+ },
+ {
+  "hostname": "mac-026",
+  "owner": "user026@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T15:59:59.000Z"
+ },
+ {
+  "hostname": "mac-027",
+  "owner": "user027@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T15:59:59.000Z"
+ },
+ {
+  "hostname": "mac-028",
+  "owner": "user028@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-029",
+  "owner": "user029@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T16:59:59.000Z"
+ },
+ {
+  "hostname": "mac-030",
+  "owner": "user030@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T11:59:59.000Z"
+ },
+ {
+  "hostname": "mac-031",
+  "owner": "user031@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T15:59:59.000Z"
+ },
+ {
+  "hostname": "mac-032",
+  "owner": "user032@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T07:59:59.000Z"
+ },
+ {
+  "hostname": "mac-033",
+  "owner": "user033@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T11:59:59.000Z"
+ },
+ {
+  "hostname": "mac-034",
+  "owner": "user034@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T10:59:59.000Z"
+ },
+ {
+  "hostname": "mac-035",
+  "owner": "user035@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T17:59:59.000Z"
+ },
+ {
+  "hostname": "mac-036",
+  "owner": "user036@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T10:59:59.000Z"
+ },
+ {
+  "hostname": "mac-037",
+  "owner": "user037@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T17:59:59.000Z"
+ },
+ {
+  "hostname": "mac-038",
+  "owner": "user038@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T18:59:59.000Z"
+ },
+ {
+  "hostname": "mac-039",
+  "owner": "user039@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T18:59:59.000Z"
+ },
+ {
+  "hostname": "mac-040",
+  "owner": "user040@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-041",
+  "owner": "user041@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T09:59:59.000Z"
+ },
+ {
+  "hostname": "mac-043",
+  "owner": "user043@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T04:59:59.000Z"
+ },
+ {
+  "hostname": "mac-044",
+  "owner": "user044@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T18:59:59.000Z"
+ },
+ {
+  "hostname": "mac-045",
+  "owner": "user045@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-046",
+  "owner": "user046@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T08:59:59.000Z"
+ },
+ {
+  "hostname": "mac-047",
+  "owner": "user047@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T18:59:59.000Z"
+ },
+ {
+  "hostname": "mac-048",
+  "owner": "user048@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T05:59:59.000Z"
+ },
+ {
+  "hostname": "mac-049",
+  "owner": "user049@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T19:59:59.000Z"
+ },
+ {
+  "hostname": "mac-050",
+  "owner": "user050@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T14:59:59.000Z"
+ },
+ {
+  "hostname": "mac-052",
+  "owner": "user052@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T12:59:59.000Z"
+ },
+ {
+  "hostname": "mac-053",
+  "owner": "user053@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T14:59:59.000Z"
+ },
+ {
+  "hostname": "mac-054",
+  "owner": "user054@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-055",
+  "owner": "user055@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T05:59:59.000Z"
+ },
+ {
+  "hostname": "mac-056",
+  "owner": "user056@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T19:59:59.000Z"
+ },
+ {
+  "hostname": "mac-057",
+  "owner": "user057@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T15:59:59.000Z"
+ },
+ {
+  "hostname": "mac-058",
+  "owner": "user058@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T19:59:59.000Z"
+ },
+ {
+  "hostname": "mac-059",
+  "owner": "user059@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T14:59:59.000Z"
+ },
+ {
+  "hostname": "mac-060",
+  "owner": "user060@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T10:59:59.000Z"
+ },
+ {
+  "hostname": "mac-061",
+  "owner": "user061@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T09:59:59.000Z"
+ },
+ {
+  "hostname": "mac-062",
+  "owner": "user062@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T16:59:59.000Z"
+ },
+ {
+  "hostname": "mac-063",
+  "owner": "user063@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-064",
+  "owner": "user064@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-065",
+  "owner": "user065@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T03:59:59.000Z"
+ },
+ {
+  "hostname": "mac-066",
+  "owner": "user066@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T15:59:59.000Z"
+ },
+ {
+  "hostname": "mac-067",
+  "owner": "user067@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T21:59:59.000Z"
+ },
+ {
+  "hostname": "mac-068",
+  "owner": "user068@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T09:59:59.000Z"
+ },
+ {
+  "hostname": "mac-070",
+  "owner": "user070@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T12:59:59.000Z"
+ },
+ {
+  "hostname": "mac-071",
+  "owner": "user071@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T09:59:59.000Z"
+ },
+ {
+  "hostname": "mac-072",
+  "owner": "user072@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T14:59:59.000Z"
+ },
+ {
+  "hostname": "mac-073",
+  "owner": "user073@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T14:59:59.000Z"
+ },
+ {
+  "hostname": "mac-074",
+  "owner": "user074@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-03T12:59:59.000Z"
+ },
+ {
+  "hostname": "mac-075",
+  "owner": "user075@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T03:59:59.000Z"
+ },
+ {
+  "hostname": "mac-076",
+  "owner": "user076@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T19:59:59.000Z"
+ },
+ {
+  "hostname": "mac-077",
+  "owner": "user077@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T16:59:59.000Z"
+ },
+ {
+  "hostname": "mac-078",
+  "owner": "user078@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T13:59:59.000Z"
+ },
+ {
+  "hostname": "mac-079",
+  "owner": "user079@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T11:59:59.000Z"
+ },
+ {
+  "hostname": "mac-080",
+  "owner": "user080@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-081",
+  "owner": "user081@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": false,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-082",
+  "owner": "user082@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T07:59:59.000Z"
+ },
+ {
+  "hostname": "mac-083",
+  "owner": "user083@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T16:59:59.000Z"
+ },
+ {
+  "hostname": "mac-085",
+  "owner": "user085@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-086",
+  "owner": "user086@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T17:59:59.000Z"
+ },
+ {
+  "hostname": "mac-087",
+  "owner": "user087@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T03:59:59.000Z"
+ },
+ {
+  "hostname": "mac-088",
+  "owner": "user088@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T08:59:59.000Z"
+ },
+ {
+  "hostname": "mac-089",
+  "owner": "user089@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-090",
+  "owner": "user090@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T15:59:59.000Z"
+ },
+ {
+  "hostname": "mac-091",
+  "owner": "user091@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-03T17:59:59.000Z"
+ },
+ {
+  "hostname": "mac-092",
+  "owner": "user092@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T07:59:59.000Z"
+ },
+ {
+  "hostname": "mac-093",
+  "owner": "user093@example.com",
+  "platform": "macOS",
+  "disk_encryption": false,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-094",
+  "owner": "user094@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T10:59:59.000Z"
+ },
+ {
+  "hostname": "mac-095",
+  "owner": "user095@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T13:59:59.000Z"
+ },
+ {
+  "hostname": "mac-096",
+  "owner": "user096@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T04:59:59.000Z"
+ },
+ {
+  "hostname": "mac-097",
+  "owner": "user097@example.com",
+  "platform": "macOS",
+  "disk_encryption": false,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T07:59:59.000Z"
+ },
+ {
+  "hostname": "mac-098",
+  "owner": "user098@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-099",
+  "owner": "user099@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-100",
+  "owner": "user100@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T04:59:59.000Z"
+ },
+ {
+  "hostname": "mac-101",
+  "owner": "user101@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-102",
+  "owner": "user102@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T10:59:59.000Z"
+ },
+ {
+  "hostname": "mac-103",
+  "owner": "user103@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-104",
+  "owner": "user104@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T14:59:59.000Z"
+ },
+ {
+  "hostname": "mac-105",
+  "owner": "user105@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-107",
+  "owner": "user107@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T15:59:59.000Z"
+ },
+ {
+  "hostname": "mac-108",
+  "owner": "user108@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T10:59:59.000Z"
+ },
+ {
+  "hostname": "mac-109",
+  "owner": "user109@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T03:59:59.000Z"
+ },
+ {
+  "hostname": "mac-110",
+  "owner": "user110@example.com",
+  "platform": "macOS",
+  "disk_encryption": false,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T03:59:59.000Z"
+ },
+ {
+  "hostname": "mac-111",
+  "owner": "user111@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T22:59:59.000Z"
+ },
+ {
+  "hostname": "mac-112",
+  "owner": "user112@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T19:59:59.000Z"
+ },
+ {
+  "hostname": "mac-113",
+  "owner": "user113@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-114",
+  "owner": "user114@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T19:59:59.000Z"
+ },
+ {
+  "hostname": "mac-115",
+  "owner": "user115@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T07:59:59.000Z"
+ },
+ {
+  "hostname": "mac-116",
+  "owner": "user116@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-117",
+  "owner": "user117@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T16:59:59.000Z"
+ },
+ {
+  "hostname": "mac-118",
+  "owner": "user118@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": false,
+  "edr_last_seen": "2026-12-23T06:59:59.000Z"
+ },
+ {
+  "hostname": "mac-119",
+  "owner": "user119@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T19:59:59.000Z"
+ },
+ {
+  "hostname": "mac-120",
+  "owner": "user120@example.com",
+  "platform": "macOS",
+  "disk_encryption": true,
+  "firewall": true,
+  "system_integrity": true,
+  "edr_running": true,
+  "edr_last_seen": "2026-12-23T07:59:59.000Z"
+ }
+]

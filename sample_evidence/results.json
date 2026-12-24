@@ -1,0 +1,292 @@
+[
+  {
+    "id": "IAM-01",
+    "title": "Active Okta users have MFA",
+    "severity": "high",
+    "frameworks": [
+      "CSF PR.AA-03",
+      "SOC2 CC6.1"
+    ],
+    "tested": 115,
+    "exceptions": [
+      {
+        "subject": "user008@example.com",
+        "reason": "no active MFA factor",
+        "source": "okta_factors.json"
+      },
+      {
+        "subject": "user013@example.com",
+        "reason": "no active MFA factor",
+        "source": "okta_factors.json"
+      },
+      {
+        "subject": "user047@example.com",
+        "reason": "no active MFA factor",
+        "source": "okta_factors.json"
+      },
+      {
+        "subject": "user065@example.com",
+        "reason": "no active MFA factor",
+        "source": "okta_factors.json"
+      },
+      {
+        "subject": "user075@example.com",
+        "reason": "no active MFA factor",
+        "source": "okta_factors.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "IAM-02",
+    "title": "Leavers have no active accounts",
+    "severity": "critical",
+    "frameworks": [
+      "CSF PR.AA-01",
+      "SOC2 CC6.2"
+    ],
+    "tested": 8,
+    "exceptions": [
+      {
+        "subject": "user010@example.com",
+        "reason": "left 2026-11-25, Okta account still active",
+        "source": "okta_users.json"
+      },
+      {
+        "subject": "user069@example.com",
+        "reason": "left 2026-10-25, Okta account still active",
+        "source": "okta_users.json"
+      },
+      {
+        "subject": "user069@example.com",
+        "reason": "left 2026-10-25, Workspace account still active",
+        "source": "workspace_users.json"
+      },
+      {
+        "subject": "user106@example.com",
+        "reason": "left 2026-12-14, Okta account still active",
+        "source": "okta_users.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "IAM-03",
+    "title": "No Okta account unused for 90 days",
+    "severity": "medium",
+    "frameworks": [
+      "CSF PR.AA-01",
+      "SOC2 CC6.2"
+    ],
+    "tested": 115,
+    "exceptions": [
+      {
+        "subject": "user005@example.com",
+        "reason": "no sign-in for 240 days",
+        "source": "okta_users.json"
+      },
+      {
+        "subject": "user012@example.com",
+        "reason": "no sign-in for 299 days",
+        "source": "okta_users.json"
+      },
+      {
+        "subject": "user028@example.com",
+        "reason": "no sign-in for 232 days",
+        "source": "okta_users.json"
+      },
+      {
+        "subject": "user056@example.com",
+        "reason": "no sign-in for 214 days",
+        "source": "okta_users.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "GWS-01",
+    "title": "Workspace users enrolled in 2-Step Verification",
+    "severity": "high",
+    "frameworks": [
+      "CSF PR.AA-03",
+      "SOC2 CC6.1"
+    ],
+    "tested": 113,
+    "exceptions": [
+      {
+        "subject": "user009@example.com",
+        "reason": "not enrolled in 2-Step Verification",
+        "source": "workspace_users.json"
+      },
+      {
+        "subject": "user031@example.com",
+        "reason": "not enrolled in 2-Step Verification",
+        "source": "workspace_users.json"
+      },
+      {
+        "subject": "user054@example.com",
+        "reason": "not enrolled in 2-Step Verification",
+        "source": "workspace_users.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "GWS-02",
+    "title": "Super admins have 2-Step Verification enforced",
+    "severity": "critical",
+    "frameworks": [
+      "CSF PR.AA-03",
+      "SOC2 CC6.1"
+    ],
+    "tested": 4,
+    "exceptions": [
+      {
+        "subject": "user055@example.com",
+        "reason": "super admin without enforced 2-Step Verification",
+        "source": "workspace_users.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "GWS-03",
+    "title": "Third-party and AI apps with sensitive scopes are approved",
+    "severity": "high",
+    "frameworks": [
+      "CSF PR.AA-05",
+      "SOC2 CC9.2"
+    ],
+    "tested": 31,
+    "exceptions": [
+      {
+        "subject": "user016@example.com",
+        "reason": "unapproved app 'AI Meeting Notes' holds: drive, gmail.readonly",
+        "source": "workspace_tokens.json"
+      },
+      {
+        "subject": "user029@example.com",
+        "reason": "unapproved app 'AI Meeting Notes' holds: drive, gmail.readonly",
+        "source": "workspace_tokens.json"
+      },
+      {
+        "subject": "user073@example.com",
+        "reason": "unapproved app 'AI Meeting Notes' holds: drive, gmail.readonly",
+        "source": "workspace_tokens.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "GCP-01",
+    "title": "No public access or basic roles in GCP IAM",
+    "severity": "critical",
+    "frameworks": [
+      "CSF PR.AA-05",
+      "SOC2 CC6.3"
+    ],
+    "tested": 11,
+    "exceptions": [
+      {
+        "subject": "user001@example.com",
+        "reason": "holds basic role roles/owner",
+        "source": "gcp_iam_policy.json"
+      },
+      {
+        "subject": "legacy-deploy@demo-project.iam.gserviceaccount.com",
+        "reason": "holds basic role roles/editor",
+        "source": "gcp_iam_policy.json"
+      },
+      {
+        "subject": "allUsers",
+        "reason": "public access through roles/storage.objectViewer",
+        "source": "gcp_iam_policy.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "GCP-02",
+    "title": "Service account keys rotated within 90 days",
+    "severity": "high",
+    "frameworks": [
+      "CSF PR.AA-01",
+      "SOC2 CC6.1"
+    ],
+    "tested": 4,
+    "exceptions": [
+      {
+        "subject": "legacy-deploy@demo-project.iam.gserviceaccount.com",
+        "reason": "key key-legacy-deploy is 400 days old",
+        "source": "gcp_sa_keys.json"
+      },
+      {
+        "subject": "backup@demo-project.iam.gserviceaccount.com",
+        "reason": "key key-backup is 120 days old",
+        "source": "gcp_sa_keys.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "END-01",
+    "title": "Endpoints meet the security baseline",
+    "severity": "high",
+    "frameworks": [
+      "CSF PR.PS-01",
+      "SOC2 CC6.8"
+    ],
+    "tested": 112,
+    "exceptions": [
+      {
+        "subject": "mac-081",
+        "reason": "off or unknown: firewall",
+        "source": "endpoints.json"
+      },
+      {
+        "subject": "mac-093",
+        "reason": "off or unknown: disk encryption",
+        "source": "endpoints.json"
+      },
+      {
+        "subject": "mac-097",
+        "reason": "off or unknown: disk encryption",
+        "source": "endpoints.json"
+      },
+      {
+        "subject": "mac-110",
+        "reason": "off or unknown: disk encryption",
+        "source": "endpoints.json"
+      }
+    ],
+    "status": "FAIL"
+  },
+  {
+    "id": "END-02",
+    "title": "EDR running and seen within 7 days",
+    "severity": "high",
+    "frameworks": [
+      "CSF DE.CM-09",
+      "SOC2 CC7.2"
+    ],
+    "tested": 112,
+    "exceptions": [
+      {
+        "subject": "mac-074",
+        "reason": "EDR last check-in: 20 days ago",
+        "source": "endpoints.json"
+      },
+      {
+        "subject": "mac-091",
+        "reason": "EDR last check-in: 20 days ago",
+        "source": "endpoints.json"
+      },
+      {
+        "subject": "mac-118",
+        "reason": "EDR agent not running",
+        "source": "endpoints.json"
+      }
+    ],
+    "status": "FAIL"
+  }
+]

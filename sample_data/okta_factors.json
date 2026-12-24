@@ -1,0 +1,927 @@
+{
+ "00u000001": [
+  {
+   "id": "mfa000001",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000002": [
+  {
+   "id": "mfa000002",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000003": [
+  {
+   "id": "mfa000003",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000004": [
+  {
+   "id": "mfa000004",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000005": [
+  {
+   "id": "mfa000005",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000006": [
+  {
+   "id": "mfa000006",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000007": [
+  {
+   "id": "mfa000007",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000008": [],
+ "00u000009": [
+  {
+   "id": "mfa000009",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000010": [
+  {
+   "id": "mfa000010",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000011": [
+  {
+   "id": "mfa000011",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000012": [
+  {
+   "id": "mfa000012",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000013": [],
+ "00u000014": [
+  {
+   "id": "mfa000014",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000015": [
+  {
+   "id": "mfa000015",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000016": [
+  {
+   "id": "mfa000016",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000017": [
+  {
+   "id": "mfa000017",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000018": [
+  {
+   "id": "mfa000018",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000019": [
+  {
+   "id": "mfa000019",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000020": [
+  {
+   "id": "mfa000020",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000021": [
+  {
+   "id": "mfa000021",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000022": [
+  {
+   "id": "mfa000022",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000023": [
+  {
+   "id": "mfa000023",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000024": [
+  {
+   "id": "mfa000024",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000025": [
+  {
+   "id": "mfa000025",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000026": [
+  {
+   "id": "mfa000026",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000027": [
+  {
+   "id": "mfa000027",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000028": [
+  {
+   "id": "mfa000028",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000029": [
+  {
+   "id": "mfa000029",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000030": [
+  {
+   "id": "mfa000030",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000031": [
+  {
+   "id": "mfa000031",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000032": [
+  {
+   "id": "mfa000032",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000033": [
+  {
+   "id": "mfa000033",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000034": [
+  {
+   "id": "mfa000034",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000035": [
+  {
+   "id": "mfa000035",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000036": [
+  {
+   "id": "mfa000036",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000037": [
+  {
+   "id": "mfa000037",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000038": [
+  {
+   "id": "mfa000038",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000039": [
+  {
+   "id": "mfa000039",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000040": [
+  {
+   "id": "mfa000040",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000041": [
+  {
+   "id": "mfa000041",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000042": [
+  {
+   "id": "mfa000042",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000043": [
+  {
+   "id": "mfa000043",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000044": [
+  {
+   "id": "mfa000044",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000045": [
+  {
+   "id": "mfa000045",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000046": [
+  {
+   "id": "mfa000046",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000047": [],
+ "00u000048": [
+  {
+   "id": "mfa000048",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000049": [
+  {
+   "id": "mfa000049",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000050": [
+  {
+   "id": "mfa000050",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000051": [
+  {
+   "id": "mfa000051",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000052": [
+  {
+   "id": "mfa000052",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000053": [
+  {
+   "id": "mfa000053",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000054": [
+  {
+   "id": "mfa000054",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000055": [
+  {
+   "id": "mfa000055",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000056": [
+  {
+   "id": "mfa000056",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000057": [
+  {
+   "id": "mfa000057",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000058": [
+  {
+   "id": "mfa000058",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000059": [
+  {
+   "id": "mfa000059",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000060": [
+  {
+   "id": "mfa000060",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000061": [
+  {
+   "id": "mfa000061",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000062": [
+  {
+   "id": "mfa000062",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000063": [
+  {
+   "id": "mfa000063",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000064": [
+  {
+   "id": "mfa000064",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000065": [],
+ "00u000066": [
+  {
+   "id": "mfa000066",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000067": [
+  {
+   "id": "mfa000067",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000068": [
+  {
+   "id": "mfa000068",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000069": [
+  {
+   "id": "mfa000069",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000070": [
+  {
+   "id": "mfa000070",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000071": [
+  {
+   "id": "mfa000071",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000072": [
+  {
+   "id": "mfa000072",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000073": [
+  {
+   "id": "mfa000073",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000074": [
+  {
+   "id": "mfa000074",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000075": [],
+ "00u000076": [
+  {
+   "id": "mfa000076",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000077": [
+  {
+   "id": "mfa000077",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000078": [
+  {
+   "id": "mfa000078",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000079": [
+  {
+   "id": "mfa000079",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000080": [
+  {
+   "id": "mfa000080",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000081": [
+  {
+   "id": "mfa000081",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000082": [
+  {
+   "id": "mfa000082",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000083": [
+  {
+   "id": "mfa000083",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000084": [
+  {
+   "id": "mfa000084",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000085": [
+  {
+   "id": "mfa000085",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000086": [
+  {
+   "id": "mfa000086",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000087": [
+  {
+   "id": "mfa000087",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000088": [
+  {
+   "id": "mfa000088",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000089": [
+  {
+   "id": "mfa000089",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000090": [
+  {
+   "id": "mfa000090",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000091": [
+  {
+   "id": "mfa000091",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000092": [
+  {
+   "id": "mfa000092",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000093": [
+  {
+   "id": "mfa000093",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000094": [
+  {
+   "id": "mfa000094",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000095": [
+  {
+   "id": "mfa000095",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000096": [
+  {
+   "id": "mfa000096",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000097": [
+  {
+   "id": "mfa000097",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000098": [
+  {
+   "id": "mfa000098",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000099": [
+  {
+   "id": "mfa000099",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000100": [
+  {
+   "id": "mfa000100",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000101": [
+  {
+   "id": "mfa000101",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000102": [
+  {
+   "id": "mfa000102",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000103": [
+  {
+   "id": "mfa000103",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000104": [
+  {
+   "id": "mfa000104",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000105": [
+  {
+   "id": "mfa000105",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000106": [
+  {
+   "id": "mfa000106",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000107": [
+  {
+   "id": "mfa000107",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000108": [
+  {
+   "id": "mfa000108",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000109": [
+  {
+   "id": "mfa000109",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000110": [
+  {
+   "id": "mfa000110",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000111": [
+  {
+   "id": "mfa000111",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000112": [
+  {
+   "id": "mfa000112",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000113": [
+  {
+   "id": "mfa000113",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000114": [
+  {
+   "id": "mfa000114",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000115": [
+  {
+   "id": "mfa000115",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000116": [
+  {
+   "id": "mfa000116",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000117": [
+  {
+   "id": "mfa000117",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000118": [
+  {
+   "id": "mfa000118",
+   "factorType": "webauthn",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000119": [
+  {
+   "id": "mfa000119",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ],
+ "00u000120": [
+  {
+   "id": "mfa000120",
+   "factorType": "push",
+   "provider": "OKTA",
+   "status": "ACTIVE"
+  }
+ ]
+}

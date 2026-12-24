@@ -1,0 +1,41 @@
+{
+ "version": 3,
+ "bindings": [
+  {
+   "role": "roles/owner",
+   "members": [
+    "user:user001@example.com"
+   ]
+  },
+  {
+   "role": "roles/editor",
+   "members": [
+    "serviceAccount:legacy-deploy@demo-project.iam.gserviceaccount.com"
+   ]
+  },
+  {
+   "role": "roles/storage.objectViewer",
+   "members": [
+    "allUsers",
+    "user:user002@example.com"
+   ]
+  },
+  {
+   "role": "roles/logging.viewer",
+   "members": [
+    "user:user003@example.com",
+    "user:user004@example.com",
+    "user:user005@example.com",
+    "user:user006@example.com",
+    "user:user008@example.com",
+    "user:user009@example.com"
+   ]
+  },
+  {
+   "role": "roles/run.invoker",
+   "members": [
+    "serviceAccount:scheduler@demo-project.iam.gserviceaccount.com"
+   ]
+  }
+ ]
+}

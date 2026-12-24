@@ -1,0 +1,17 @@
+{
+  "tool": "evidenceguard 0.1.0",
+  "as_of": "2026-12-23T23:59:59+00:00",
+  "files": {
+    "raw/approved_apps.json": "38c79712b4c4fc641d193ebfdd54758bf6379444afc03214ace18b372ead0181",
+    "raw/endpoints.json": "850564fa8289449fd75898e607488b7d245137b346c7035a68f870533e3a41bf",
+    "raw/gcp_iam_policy.json": "e8a81fc2bc5e2dfbc96844b16034ab52d7a30303f90244e0e1d523f74906fc56",
+    "raw/gcp_sa_keys.json": "7bf326b04ab1aab989b161d51576ba58bdf144d715198eebe4c54503e95cfe08",
+    "raw/hr_roster.csv": "9fd5c7127170d965caa05a7653a75f64e0ab5218bd3ec228077bfc9afaa6b9e8",
+    "raw/okta_factors.json": "7dea04e1945231b2fea2675b75f622df9a3b046dee0d2fc54fa60fdc65d440f2",
+    "raw/okta_users.json": "5b96cea64e6f4876cd3d7247652ee748a4e40a13acc84208ef3b6800dbf14a2f",
+    "raw/workspace_tokens.json": "e0a13a76e8a425e61410b77e364152e5ef82dae99a4f02565431989e18494c35",
+    "raw/workspace_users.json": "a260e5f1fd83a7daabd69785173207634127e353ce3fc236c1c24a17a790dbd2",
+    "report.md": "e58853fdfd00d09ca6688e9c09d201d11623ee39fa6b866423498b4192dc739d",
+    "results.json": "acae512119cb758fd470b2a5062a3297a927d8129fb1583b04af5adb12624ff3"
+  }
+}
